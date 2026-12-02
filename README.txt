@@ -15,13 +15,6 @@ CARA MENJALANKAN (XAMPP / Laragon / MAMP)
    Pembeli : http://localhost/almostfood/pembeli.html
    Admin   : http://localhost/almostfood/admin.html
 
-LOGIN ADMIN AWAL
-   Email   : admin@hematbite.local
-   Sandi   : hematbite123
-   GANTI segera lewat terminal di folder proyek:
-   php create_admin.php emailbaru@contoh.com 'SandiBaruMinimal8Karakter'
-   (lalu hapus admin lama langsung di tabel `admins` bila tidak dipakai)
-
 TANPA APACHE (PHP built-in server)
    php -S 127.0.0.1:8000   lalu buka http://127.0.0.1:8000/pembeli.html
    MySQL tetap harus menyala dan database sudah diimpor.
